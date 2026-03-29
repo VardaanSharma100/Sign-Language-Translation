@@ -1,0 +1,1 @@
+from .caption_model import caption_model

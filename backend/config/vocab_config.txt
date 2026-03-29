@@ -1,0 +1,9 @@
+paths:
+  vocab_path: data/vocab.txt   
+
+vocab:
+  pad_id: 0
+  bos_id: 1
+  eos_id: 2
+  unk_id: 3
+  size: 11922                 
